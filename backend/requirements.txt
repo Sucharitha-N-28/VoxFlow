@@ -77,7 +77,6 @@ psycopg-binary==3.3.10
 psycopg2-binary==2.9.13
 pyasn1==0.6.5
 pyasn1_modules==0.4.2
-PyAudio==0.2.14
 pycparser==3.12
 pydantic==2.14.4
 pydantic_core==2.50.5
