@@ -2,8 +2,10 @@
 import { useState, useEffect, useRef } from "react";
 import "./App.css";
 
-const API_URL = const API_URL = "https://voxflow-backend-6oio.onrender.com/api/transcriptions/";
+
+const API_URL = "https://voxflow-backend-6oio.onrender.com/api/transcriptions/";
 const WS_URL = "wss://voxflow-backend-6oio.onrender.com/ws/transcription/";
+
 
 function convertToPCM16(input, inputSampleRate, outputSampleRate = 16000) {
   const ratio = inputSampleRate / outputSampleRate;
