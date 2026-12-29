@@ -3,8 +3,8 @@ import { useState, useEffect, useRef } from "react";
 import "./App.css";
 
 
-const API_URL = "https://voxflow-backend-6oio.onrender.com/api/transcriptions/";
-const WS_URL = "wss://voxflow-backend-6oio.onrender.com/ws/transcription/";
+const API_URL = "https://voxflow-backend-60io.onrender.com/api/transcriptions/";
+const WS_URL = "wss://voxflow-backend-60io.onrender.com/ws/transcription/";
 
 
 function convertToPCM16(input, inputSampleRate, outputSampleRate = 16000) {
